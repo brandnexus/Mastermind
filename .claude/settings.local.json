@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(uv sync:*)",
+      "Bash(where:*)",
+      "Bash(pip install:*)",
+      "Bash(node --version:*)",
+      "Bash(pnpm --version:*)",
+      "Bash(pnpm install:*)",
+      "Bash(python run_migrations.py:*)",
+      "Bash(python -m uv run:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Start-Sleep -Seconds 3; curl -s http://localhost:8000/api/organizations\")",
+      "Bash(powershell -Command \"Invoke-RestMethod -Uri ''http://localhost:8000/api/organizations'' -Method Get\")",
+      "Bash(powershell -Command:*)",
+      "Bash(pnpm dev)"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mastermind",
+  "version": "1.0.0",
+  "description": "Custom skills and agents for Mastermind AI consulting platform development",
+  "skills": [
+    "skills/init-mastermind-structure.md",
+    "skills/create-migration.md",
+    "skills/test-council.md",
+    "skills/sync-gdrive.md",
+    "skills/run-rag-query.md",
+    "skills/validate-deliverable.md"
+  ],
+  "agents": [
+    "agents/backend-builder.md",
+    "agents/frontend-builder.md",
+    "agents/template-designer.md"
+  ]
+}
